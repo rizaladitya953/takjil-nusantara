@@ -1,0 +1,8 @@
+baseURL="https://takjil-nusantara.netlify.app/"
+title="Takjil Nusantara — Menu Sahur & Buka Puasa Ramadan"
+languageCode="id-id"
+[params]
+description="Takjil khas Nusantara: kolak, es buah, bubur manis, dan jajanan pasar Ramadan."
+accent="#be185d"
+[markup.goldmark.renderer]
+unsafe=true

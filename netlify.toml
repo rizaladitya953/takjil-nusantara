@@ -1,0 +1,9 @@
+[build]
+  command = "hugo --gc --minify -b https://takjil-nusantara.netlify.app/"
+  publish = "public"
+[build.environment]
+  HUGO_VERSION = "0.121.2"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
